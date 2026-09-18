@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 ## Hey, I'm Ram 👋
 
-I'm a Workday Functional Consultant based in the United States, recently finished my Master's in Information Management at UIUC.
+I'm a Workday Functional Consultant/Analyst based in the United States, recently finished my Master's in Information Management at UIUC.
 
 I've spent 4+ years in the Workday ecosystem - 3+ years implementing Workday HCM & Benefits at Accenture, and most recently a year at CCC Intelligent Solutions in Chicago. Configuring, deploying, and helping enterprises get their people systems right. 🛠️
 
