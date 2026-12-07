@@ -25,4 +25,4 @@ Now I'm expanding beyond that. I'm learning and building with AI Agents, Data, a
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ramprasathls-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramprasathls)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ramprasathls-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramprasathls) ![Profile Views](https://komarev.com/ghpvc/?username=Ramprasathls&style=flat-square&color=0A66C2&label=Profile+Views)
