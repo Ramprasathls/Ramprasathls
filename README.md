@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Ram 👋</h1>
+<h1 align="left">Hi, I'm Ram 👋</h1>
 
 ---
 
-<h3 align="center">building in ai · uiuc alum · former consultant @ accenture</h3>
+<h3 align="left">building with ai · uiuc alum · former consultant @ accenture</h3>
 
 ---
 
