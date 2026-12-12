@@ -2,7 +2,7 @@
 
 ---
 
-<h3 align="left">Building with ai · UIUC Alum · Former Consultant @ Accenture</h3>
+<h3 align="left">Building with AI · UIUC Alum · Former Consultant @ Accenture</h3>
 
 ---
 
